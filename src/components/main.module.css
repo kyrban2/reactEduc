@@ -1,0 +1,23 @@
+.content{
+display: flex;
+flex-direction: column;
+gap:10px;
+    grid-area:main;
+}
+
+.info{
+  display: flex;
+   align-items:flex-start;
+  gap:20px;
+  
+}
+
+
+.fon{
+  width:800px;
+  height: 180px;
+}
+.berd{
+  width:120px;
+  height: 120px;
+}

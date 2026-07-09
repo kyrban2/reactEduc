@@ -1,0 +1,8 @@
+.Appheader{
+grid-area:App-header;
+background-color: blueviolet;
+}
+ .Appheader img{
+  width:60px;
+  height:60px;
+} 

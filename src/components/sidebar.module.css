@@ -1,0 +1,26 @@
+
+
+.bar{
+ 
+
+  grid-area:n;
+   background-color: rgb(49, 110, 110);
+}
+.item{
+margin: 10px 20px;
+  
+
+  
+}
+.item a{
+  color:azure;
+  transition:color 0.3s ease-in ;
+  
+}
+.item a:hover{
+color: rgb(77, 69, 69);
+
+}
+.item.active a{
+  color:brown;
+}
